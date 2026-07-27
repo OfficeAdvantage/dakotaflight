@@ -64,7 +64,11 @@
     })
     .then(data => {
       thisForm.querySelector('.loading').classList.remove('d-block');
-      if (data.trim() == 'OK') {
+      let ok = data.trim() == 'OK';
+      if (!ok) {
+        try { ok = JSON.parse(data).success === true; } catch (e) {}
+      }
+      if (ok) {
         thisForm.querySelector('.sent-message').classList.add('d-block');
         thisForm.reset(); 
       } else {
