@@ -21,6 +21,7 @@
 ## Aircraft (rental rates include fuel; all rates subject to change)
 
 - [Piper Cherokee Warrior](https://dakotaflight.com/piper.html): primary trainer, 4 seats
+- [Piper Cherokee 140](https://dakotaflight.com/piper-cherokee-140.html): rental aircraft, $160 per hour, 4 seats
 - [Cessna 182 RG](https://dakotaflight.com/cessna.html): high-performance and complex trainer, 4 seats
 - [Gulfstream GA-7 Grumman Cougar](https://dakotaflight.com/gruman.html): multi-engine trainer, 4 seats
 - [J3 Piper Cub](https://dakotaflight.com/j3-piper.html): light sport and tailwheel, 2 seats
