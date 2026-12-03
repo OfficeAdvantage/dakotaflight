@@ -1,0 +1,33 @@
+# Dakota Flight Center
+
+> Dakota Flight Center is an independent FAA Part 61 flight school at Mitchell Municipal Airport (George McGovern Terminal) in Mitchell, South Dakota. Founded in 2016, it offers one-on-one and small-group flight training with morning, evening and weekend scheduling.
+
+- Address: 5971 Airport Road, Mitchell, SD 57301, USA
+- Phone: (605) 299-4359
+- Hours: open 24/7 for pilots and students
+- Email: partners@dakotaflight.com
+- Facebook: https://www.facebook.com/dakotaflight/
+- New students can start with a Discovery Flight.
+
+## Training
+
+- [Private Pilot](https://dakotaflight.com/private-pilot.html): requirements and flight time for the Private Pilot Certificate
+- [Instrument Rating](https://dakotaflight.com/instrument.html)
+- [Commercial Pilot](https://dakotaflight.com/commercial.html)
+- [Multi-Engine Rating](https://dakotaflight.com/multi-engine.html)
+- [Tailwheel Endorsement](https://dakotaflight.com/tailwheel.html)
+- [Instructor Ratings (CFI, CFII, MEI)](https://dakotaflight.com/cfi-cfii.html)
+
+## Aircraft (rental rates include fuel; all rates subject to change)
+
+- [Piper Cherokee Warrior](https://dakotaflight.com/piper.html): primary trainer, 4 seats
+- [Cessna 182 RG](https://dakotaflight.com/cessna.html): high-performance and complex trainer, 4 seats
+- [Gulfstream GA-7 Grumman Cougar](https://dakotaflight.com/gruman.html): multi-engine trainer, 4 seats
+- [J3 Piper Cub](https://dakotaflight.com/j3-piper.html): light sport and tailwheel, 2 seats
+- [American Legend Cub](https://dakotaflight.com/legend-cub.html): light sport and tailwheel, 2 seats
+- [Helicopter](https://dakotaflight.com/helicopter.html): rental for rated pilots only, 2 seats
+
+## More
+
+- [About us and our history](https://dakotaflight.com/about.html)
+- [Contact](https://dakotaflight.com/contact.html)

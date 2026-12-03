@@ -33,3 +33,45 @@
 }
 
 .swiper-wrapper{text-align:center;}
+
+/* SEO heading changes: the site name in the header is no longer an h1,
+   and each page's main title is now the h1. These rules keep the look the same. */
+.header .site-title {
+  font-family: var(--font-primary);
+  font-size: calc(1.375rem + 1.5vw);
+  font-weight: 500;
+  line-height: 1.2;
+  margin-bottom: .5rem;
+}
+@media (min-width: 1200px) {
+  .header .site-title { font-size: 2.5rem; }
+}
+.breadcrumbs h1 {
+  font-size: 56px;
+  font-weight: 500;
+  color: #fff;
+  font-family: var(--font-secondary);
+}
+.hero .info h1 {
+  color: #fff;
+  margin-bottom: 30px;
+  padding-bottom: 30px;
+  font-size: 56px;
+  font-weight: 700;
+  position: relative;
+}
+.hero .info h1:after {
+  content: "";
+  position: absolute;
+  display: block;
+  width: 80px;
+  height: 4px;
+  background: var(--color-primary);
+  left: 0;
+  right: 0;
+  bottom: 0;
+  margin: auto;
+}
+@media (max-width: 768px) {
+  .hero .info h1 { font-size: 36px; }
+}
