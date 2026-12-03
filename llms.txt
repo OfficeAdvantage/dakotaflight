@@ -25,7 +25,6 @@
 - [Cessna 182 RG](https://dakotaflight.com/cessna.html): high-performance and complex trainer, 4 seats
 - [Gulfstream GA-7 Grumman Cougar](https://dakotaflight.com/gruman.html): multi-engine trainer, 4 seats
 - [American Legend Cub](https://dakotaflight.com/legend-cub.html): light sport and tailwheel, 2 seats
-- [Helicopter](https://dakotaflight.com/helicopter.html): rental for rated pilots only, 2 seats
 
 ## More
 
