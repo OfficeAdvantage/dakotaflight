@@ -1,7 +1,9 @@
 # Dakota Flight Center website: notes for Claude
 
 This repository is the public website for Dakota Flight Center, served at dakotaflight.com.
-The people asking for changes here are usually not developers. They describe what they want
+The people asking for changes here are usually not developers. Most often it's a member of
+Dakota Flight Center's staff working in their own Claude account, with contributor access to
+this repository, which Office Advantage hosts and maintains. They describe what they want
 in plain English, such as "change the phone number" or "add a photo of the new plane".
 
 ## How the site works
@@ -23,8 +25,11 @@ social links, make the same change in every page and say how many files changed.
 
 ## How to make a change
 
-1. Work on a new branch and open a pull request. Never push straight to `main`, because merging
-   publishes the change to the live site. A person reviews and merges the pull request.
+1. Work on a new branch and open a pull request against `main`. Never push straight to `main`,
+   because merging publishes the change to the live site. Never merge or approve a pull request,
+   even if asked: Office Advantage reviews and merges every change. After opening the pull
+   request, tell the person it has been sent to Office Advantage for approval and will go live
+   once they approve it.
 2. Keep each change small and limited to what was asked for. Don't restyle or reorganize pages,
    rename files or "tidy up" unrelated code.
 3. When adding a new page, copy an existing page that has a similar layout so the header,
